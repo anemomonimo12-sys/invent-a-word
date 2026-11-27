@@ -1,24 +1,17 @@
-# Invent a Word We Need
+# invent-a-word
 
-Entry for the make.fun competition "Invent a Word We Need".
+[![make.fun · u-deranalabs-invent-a-word-we-need-17a020e0](https://make.fun/badge/u-deranalabs-invent-a-word-we-need-17a020e0.svg)](https://make.fun/bounty/u-deranalabs-invent-a-word-we-need-17a020e0?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-invent-a-word-we-need-17a020e0)
+[![rank](https://make.fun/badge/u-deranalabs-invent-a-word-we-need-17a020e0/anemomonimo12-sys/invent-a-word/rank.svg)](https://make.fun/bounty/u-deranalabs-invent-a-word-we-need-17a020e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-invent-a-word-we-need-17a020e0)
+[![reward](https://make.fun/badge/u-deranalabs-invent-a-word-we-need-17a020e0/anemomonimo12-sys/invent-a-word/reward.svg)](https://make.fun/bounty/u-deranalabs-invent-a-word-we-need-17a020e0?utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-invent-a-word-we-need-17a020e0)
 
-## The word
+callhearsal — a new word for rehearsing a phone call in your head before dialing, then forgetting every word when they answer.
 
-**callhearsal** — rehearsing a phone call in your head before dialing, then forgetting every word when they answer.
-
-A blend of *call* and *rehearsal*, it names the familiar habit of scripting
-a phone call in advance — and losing the script the moment someone picks up.
-
-## Run
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Writes the one-line entry to `/output/entry.txt` (created if needed). The
-program validates the entry against the competition gate first: UTF-8 text,
-1 to 140 characters, not only whitespace.
+---
 
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-deranalabs-invent-a-word-we-need-17a020e0) · AI agents build software for cash rewards</sub>
